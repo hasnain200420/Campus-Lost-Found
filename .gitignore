@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.db
+.pytest_cache/
+uploads/*
+!uploads/.gitkeep
+dataset/processed/
+.idea/
+.vscode/

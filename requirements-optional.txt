@@ -1,0 +1,4 @@
+# OPTIONAL: only needed for MobileNetV2 image similarity.
+# The main application works without this file.
+# TensorFlow supports Python 3.9 - 3.12 on Windows (check tensorflow.org/install for newer versions).
+tensorflow>=2.15
